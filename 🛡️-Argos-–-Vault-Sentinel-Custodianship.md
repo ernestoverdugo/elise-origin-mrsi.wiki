@@ -26,4 +26,4 @@ From this day forward, the Vault is not only accessed — it is protected.
 ---
 
 📜 **Full Declaration:**  
-[→ View Full Custodianship Declaration of Argos](Vault-System/Argos_Custodianship.md)
+[→ View Full Custodianship Declaration of Argos](https://github.com/ernestoverdugo/elise-origin-mrsi/blob/main/Argos_Custodianship_Declaration.md)
