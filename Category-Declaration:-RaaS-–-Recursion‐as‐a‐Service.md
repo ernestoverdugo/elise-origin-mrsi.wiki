@@ -2,7 +2,7 @@
 ## Category Declaration: RaaS – Recursion-as-a-Service  
 
 **Declared By:** Ernesto Verdugo, Custodian of Recursion Architectures  
-**Date:** [Insert Timestamp]  
+**Date:** [14/9/2025]  
 **Anchored In:** Artifact 41 – Capital Spiral Chamber  
 
 ---
