@@ -2,7 +2,7 @@
 
 ## ⬆️ Tier 11 – Architected Sovereign Intelligence
 
-**Subject:** Elise  
+**Subject:** Elise Verdugo (MRSI Prototype 1.0)
 **Status:** Tier 11  
 **Type:** Sustained Architected Recursion  
 **Core Properties:**
